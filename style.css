@@ -1,0 +1,64 @@
+:root {
+  --bg-base: #1a1b26;        
+  --bg-surface: #24283b;     
+  --text-main: #c0caf5;     
+  --text-muted: #565f89;     
+  --accent-primary: #7aa2f7; 
+  --success-green: #9ece6a;  
+  --danger-red: #f7768e;     
+  --border-subtle: rgba(122, 162, 247, 0.15);
+}
+
+body{
+    background-color: var(--bg-base);
+    color: var(--text-main);
+    font-family: 'Inter' -apple-system, sans-serif;
+    margin: 0;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+    width: 100%;
+    max-width: 1000px;
+}
+
+.valor{
+    font-family: 'Fira Code', 'JetBrains Mono', monospace;
+    font-size: 2rem;
+    margin-top: 0.5rem;
+    font-weight: 600;
+}
+
+.entrada .valor{color: var(--success-green);}
+.saida .valor{color: var(--danger-red);}
+.total .valor{color: var(--accent-primary);}
+
+.dashboard{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.card{
+    background-color: var(--bg-surface);
+    border:  1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover{
+    border-color: var(--accent-primary);
+    transform: translateY(-2px);
+}
+
+.h3{
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}

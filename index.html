@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Sistema de Caixa Pessoal</title>
+</head>
+
+<body>
+    <main class="container">
+        <!--Cabeçalho -->
+        <header>
+            <h1>Meu Caixa Pessoal</h1>
+            <button class="btn-novo">+ Nova Transação</button>
+        </header>
+
+        <!--Formulário-->
+
+        <section class="formulario-container">
+            <form id="form-transacao">
+                <div class="input-group">
+                    <label for="descricao">Descrição</label>
+                    <input type="text" id="descricao" placeholder="Conta de Luz" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="valor">Valor (R$)</label>
+                    <input type="number" id="valor" step="0.01" placeholder="0.00" required>
+                </div>
+
+                
+            </form>
+        </section>
+
+        <!-- Cartões de Resumo -->
+         <section class="dashboard">
+            <div class="card entrada">
+                <h3>Entradas</h3>
+                <p class="valor">R$ 0,00</p>
+            </div>
+            <div class="card saida">
+                <h3>Saídas</h3>
+                <p class="valor">R$ 0,00</p>
+            </div>
+            <div class="card total">
+                <h3>Saldo Total</h3>
+                <p class="valor">R$ 0,00</p>
+            </div>
+         </section>
+         <!--Tabela de Dados-->
+         <section class="historico">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Descrição</th>
+                        <th>Valor</th>
+                        <th>Categoria</th>
+                        <th>Data</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td></td>
+                        <td class="despesa"></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+         </section>
+    </main>
+    
+</body>
+</html>
